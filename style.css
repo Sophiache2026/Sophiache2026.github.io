@@ -57,7 +57,7 @@ fieldset [aria-pressed=true]{background:var(--accent);color:var(--card)}
 #auto{width:100%;min-height:40px;border:1px solid var(--line);color:var(--accent)}
 #auto:hover,#close:hover,#again:hover,.end a:hover{background:var(--wash)}
 .signature{position:absolute;left:50%;top:40%;transform:translate(-50%,-50%);text-align:center;pointer-events:none}
-h1{font:normal clamp(84px,8.4vw,166px)/1.1 var(--serif);letter-spacing:.055em;padding-left:.055em;text-shadow:0 3px 23px #13204c55}
+h1{white-space:nowrap;font:normal clamp(84px,8.4vw,166px)/1.1 var(--serif);letter-spacing:.055em;padding-left:.055em;text-shadow:0 3px 23px #13204c55}
 .signature svg{margin:clamp(10px,1vw,19px) auto 0;width:60%;color:#ffe3a2}
 [data-hour=day] .signature,[data-hour=morning] .signature{color:#19335a}
 :is([data-hour=day],[data-hour=morning]) h1{text-shadow:0 2px 20px #ffffffe0}
