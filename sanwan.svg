@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216">
+ <defs>
+  <linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#075058"/><stop offset=".66" stop-color="#3ca39b"/><stop offset="1" stop-color="#ffdea4"/></linearGradient>
+  <linearGradient id="green" x2="0" y2="1"><stop stop-color="#115961"/><stop offset="1" stop-color="#70b3a0"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2b4"/><stop offset="1" stop-color="#e49057"/></linearGradient>
+  <path id="cloud" d="M0 0h84q18-1 11-9t-16 1q-4-12-16-9t-12 10H31q-11 0-13 7M14 6h60m-44 5h17"/>
+  <path id="wave" d="M-10 184C92 109 196 267 351 187S499 139 503 134"/>
+ </defs>
+ <path fill="url(#sky)" d="M0 0H480V216H0z"/>
+ <circle fill="url(#sun)" cx="364" cy="71" r="34"/>
+ <g fill="none" stroke="#ffd88c" stroke-width="1.2" opacity=".8">
+  <circle cx="364" cy="71" r="41"/><use href="#cloud" x="319" y="102"/><use href="#cloud" x="386" y="68"/>
+  <use href="#cloud" x="-11" y="63"/><use href="#cloud" x="72" y="47"/>
+  <path d="M0 76h124m210-48h87M105 34h35M0 30h45"/>
+ </g>
+ <path fill="#9ed0b6" opacity=".55" d="M0 135q18-50 42-43t44 23q22 17 30 0t27-8q23 32 51 39l85-6q44-47 51-24t31 15q36-46 54-43t65 54V216H0Z"/>
+ <path fill="url(#green)" d="M0 81q32-6 47 22t29 23 27 4q67 49 102 47t118-29q47-37 53-24t41-5q42-40 63-12v109H0Z"/>
+ <path fill="#0a4c4f" d="M0 141q22 10 47-7t36 6q20 21 57 18t66 36l91-7q6-10 38-11 18-2 34-23t30-16q12 8 19 1t19-21q22-11 43-40v139H0Z"/>
+ <path fill="#043940" d="M0 112Q97 143 122 177T315 208Q414 187 480 128V216H0Z"/>
+ <g fill="none" stroke="#ffdd99" stroke-width="1.2" opacity=".86">
+  <use href="#wave"/><use href="#wave" y="6"/><use href="#wave" y="12"/><use href="#wave" y="18"/><use href="#wave" y="24"/><use href="#wave" y="30"/>
+  <path d="M-8 201Q88 135 150 200T463 147L486 127M0 126q18-11 64 14t70 24M350 187q30-20 39-35t22-9q15 7 34-16l35-34"/>
+ </g>
+ <text x="242" y="137" font-family="Yu Mincho,Songti TC,Noto Serif CJK JP,serif" font-size="79" fill="#07373a" stroke="#07373a" stroke-width="5" opacity=".4" text-anchor="middle" letter-spacing="9">三韻</text>
+ <text x="242" y="135" font-family="Yu Mincho,Songti TC,Noto Serif CJK JP,serif" font-size="79" fill="#fff3c7" text-anchor="middle" letter-spacing="9">三韻</text>
+</svg>

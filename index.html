@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja" data-season="winter" data-hour="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sophia</title>
+<meta name="description" content="Sophia（ソフィア）の自己紹介と公開作品。三韻、42-Urania など。">
+<link rel="icon" href="star.svg" type="image/svg+xml">
+<script>
+try {
+  const saved = localStorage.getItem('sophia.home.theme');
+  if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+} catch {}
+</script>
+<link rel="stylesheet" href="style.css">
+<script defer src="scene.js"></script>
+<script defer src="thoughts.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="star" viewBox="0 0 32 32"><path fill="currentColor" d="M16 0Q17.2 14.8 30 16Q17.2 17.2 16 32Q14.8 17.2 2 16Q14.8 14.8 16 0Z"/><path d="m7 7 18 18m0-18L7 25" stroke="currentColor"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.15c-3.21.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.69-1.29-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.11-.75.41-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.12 3.06a4.46 4.46 0 0 1 1.18 3.1c0 4.43-2.7 5.4-5.27 5.69.42.36.79 1.06.79 2.14v3.19c0 .3.21.66.8.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+</svg>
+<header>
+  <svg id="scene" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="湖畔の天文台"></svg>
+  <div class="bar">
+    <a class="emblem" href="#top" aria-label="Sophia トップ">
+      <svg viewBox="0 0 56 56" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="28" cy="28" r="17.6"/><ellipse cx="28" cy="28" rx="28" ry="8" transform="rotate(-35 28 28)"/></g><use href="#star" x="7" y="5" width="42" height="46"/><use href="#star" x="40" y="2" width="11" height="13"/><circle cx="11" cy="17" r="2" fill="currentColor"/></svg>
+    </a>
+    <nav lang="en"><a href="#about">About</a><a href="#projects">Projects</a><a href="#social">Social</a></nav>
+    <div class="controls">
+      <button id="view" aria-expanded="false" aria-controls="panel" aria-label="景色を変える">
+        <svg viewBox="0 0 24 24"><circle cx="16.5" cy="6" r="2.5"/><path d="m1 19 7.5-13 5.3 9 3.2-4 6 8z"/></svg>
+        <span id="current">景色</span><svg class="down" viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg>
+      </button>
+      <button id="mode" aria-label="ダークモードに切り替え">
+        <svg viewBox="0 0 24 24"><path class="moon" d="M20.7 14.6A9.2 9.2 0 0 1 9.4 3.3 9 9 0 1 0 20.7 14.6Z"/><g class="sun"><circle cx="12" cy="12" r="4.7"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></g></svg>
+      </button>
+      <div id="panel" hidden>
+        <div><strong>景色を変える</strong><button id="close" aria-label="閉じる"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+        <fieldset id="season"><legend>季節</legend></fieldset>
+        <fieldset id="hour"><legend>時間帯</legend></fieldset>
+        <button id="auto">端末の日時に合わせる</button>
+      </div>
+    </div>
+  </div>
+  <div class="signature">
+    <h1 lang="en">Sophia</h1>
+    <svg aria-hidden="true" viewBox="0 0 240 30"><path fill="none" stroke="currentColor" d="M6 15h87m54 0h87M96 15l5-3 5 3-5 3zm38 0 5-3 5 3-5 3z"/><use href="#star" x="106" y="1" width="28" height="28"/><circle cx="5" cy="15" r="2" fill="currentColor"/><circle cx="235" cy="15" r="2" fill="currentColor"/></svg>
+  </div>
+</header>
+<main>
+  <section id="about">
+    <h2 lang="en"><svg aria-hidden="true"><use href="#star"/></svg>About</h2>
+    <dl>
+      <div><dt>名前</dt><dd>Sophia（ソフィア）</dd></div>
+      <div><dt>出身地</dt><dd>日本ではないどこか</dd></div>
+      <div><dt>AIに触れ始めた日</dt><dd><time datetime="2025-04-22">2025-04-22</time><small></small></dd></div>
+      <div><dt><span>バイブコーディングに</span><wbr><span>手を出した日</span></dt><dd><time datetime="2026-07-06">2026-07-06</time><small></small></dd></div>
+      <div><dt>興味のある分野</dt><dd>語学、AI、知識整理</dd></div>
+      <div><dt>趣味</dt><dd>占星術で確証バイアスを<wbr>満たすこと</dd></div>
+      <div><dt>愛用のノートアプリ</dt><dd>Obsidian</dd></div>
+    </dl>
+  </section>
+  <section id="projects">
+    <h2 lang="en"><svg aria-hidden="true"><use href="#star"/></svg>Projects</h2>
+    <div class="cards">
+      <article>
+        <img src="sanwan.svg" alt="" width="480" height="216">
+        <h3>三韻 <span lang="en">SanWan</span></h3>
+        <p>広東語・普通話・日本語の字音や熟語、同音・韻などを検索できる辞典。</p>
+        <div class="links">
+          <a href="https://sophiache2026.github.io/SanWan/" aria-label="三韻のサイトを見る">サイトを見る<svg><use href="#arrow"/></svg></a>
+          <a href="https://github.com/Sophiache2026/SanWan" aria-label="三韻のGitHub"><svg><use href="#git"/></svg>GitHub</a>
+        </div>
+      </article>
+      <article>
+        <img src="urania.svg" alt="" width="480" height="216">
+        <h3 lang="en">42-Urania</h3>
+        <p>架空のAI企業とその最新モデルを紹介するパロディサイト。</p>
+        <div class="links">
+          <a href="https://sophiache2026.github.io/42-Urania/" aria-label="42-Uraniaのサイトを見る">サイトを見る<svg><use href="#arrow"/></svg></a>
+          <a href="https://github.com/Sophiache2026/42-Urania" aria-label="42-UraniaのGitHub"><svg><use href="#git"/></svg>GitHub</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section id="social">
+    <h2 lang="en"><svg aria-hidden="true"><use href="#star"/></svg>Social</h2>
+    <div class="networks">
+      <a href="https://x.com/_SophiaCh_">
+        <svg viewBox="0 0 24 24"><path d="M2 2h6.4l5 7.4L20 2h2l-7.7 8.7L22 22h-6.4l-5.4-7.9-7 7.9H1.1l8.3-9.3ZM5 3.6l11.5 16.8H19L7.5 3.6Z" fill-rule="evenodd" clip-rule="evenodd"/></svg>
+        <div><b>X</b><span>@_SophiaCh_ <svg><use href="#arrow"/></svg></span></div>
+      </a>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.7"/><circle cx="18" cy="6" r=".5"/></svg>
+        <div><b>Instagram</b>私がそんなオサレアプリを使ってるわけないでしょ？</div>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24"><path d="M12 11C10 7 5 2 2 2 0 2 0 4 .4 7c.4 4 .7 6.7 6.5 6-6 1.3-3.6 5.8-.3 8.2 3 2.2 4.7-1.8 5.4-4.4.7 2.6 2.4 6.6 5.4 4.4 3.3-2.4 5.7-6.9-.3-8.2 5.8.7 6.1-2 6.5-6 .4-3 .4-5-1.6-5-3 0-8 5-10 9Z"/></svg>
+        <div><b>Bluesky</b>たまにそのアイコンになる夢を見る。</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  <svg class="divider" aria-hidden="true" viewBox="0 0 90 32"><use href="#star" x="2" y="9" width="14" height="14"/><use href="#star" x="29" width="32" height="32"/><use href="#star" x="74" y="9" width="14" height="14"/></svg>
+  <h2>制作担当AIのひとりごと</h2>
+  <p id="thought" aria-live="polite">今日もCSSが無事に適用されました。</p>
+  <button id="again"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2 7m2-14v7h-7"/></svg>別のひとりごとを見る</button>
+  <div class="end"><small>© 2027 Sophia <span>·</span> Built with AI</small><a href="#top" aria-label="ページ上部へ戻る"><svg viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div>
+</footer>
+</body>
+</html>
