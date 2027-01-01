@@ -67,7 +67,12 @@ function drawLake(svg, season, hour, phase) {
     <g id="tree">${path('M-3 0 0-83 3 0Z',deep)+crown()+line('M0-10L-1-68M0-40l-22-25M0-31l16-36M-1-53l10-19',deep,1.6,.8)}</g>
   </defs>`;
   art+=box(0,0,W,451,'url(#heaven)');
-  const sx=W*(narrow?(night?.18:.235):.245),sy=night?(narrow?139:165):dusk?349:hour==='day'?152:306;
+  // Sunset sits in the gap between the title and the observatory.
+  // The same centre controls the glow and its reflection in the lake.
+  const ox=W*(narrow?.807:.777), scale=Math.min(1,W/935);
+  const sx = dusk ? Math.min(W * .65, ox - 190 * scale)
+                  : W * (narrow ? (night ? .18 : .235) : .245);
+  const sy = night ? (narrow ? 139 : 165) : dusk ? 330 : hour==='day' ? 152 : 306;
   art+=dot(sx,sy,400,'url(#air)',night?.09+.2*moonlight:.28);
   art+=group(W*.52,435,W*.73,dot(0,0,1,'url(#mist)',.68),129);
   if(lit){
@@ -114,7 +119,6 @@ function drawLake(svg, season, hour, phase) {
   art+=many(W/6,()=>{const x=r(W);return light(x,distant(x)+9+r(24),.35+r(.88))});
   art+=box(0,445,W,155,'url(#water)');
   art+=group(W*.5,456,W*.44,dot(0,0,1,'url(#mist)',.62),140);
-  const ox=W*(narrow?.807:.777), scale=Math.min(1,W/935);
   art+=many(360,()=>{const x=r(W), y=445+r(160);return line(`M${x} ${y}h${3+r(56)}`,random()<.45?ice:wood,.4+r(1.9),.12+r(.37))});
   for(const x of [sx,ox,W*.35,W*.6]){
     art+=many(48,()=>{const y=r(142);return box(x+(r(1)-.5)*(35+y*.72)-8,445+y,1+r(18),.5+r(2),gold,r(.68))});
