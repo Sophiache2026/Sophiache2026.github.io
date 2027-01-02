@@ -1,26 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 216">
+ <title>三韻</title>
  <defs>
-  <linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#075058"/><stop offset=".66" stop-color="#3ca39b"/><stop offset="1" stop-color="#ffdea4"/></linearGradient>
-  <linearGradient id="green" x2="0" y2="1"><stop stop-color="#115961"/><stop offset="1" stop-color="#70b3a0"/></linearGradient>
-  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2b4"/><stop offset="1" stop-color="#e49057"/></linearGradient>
+  <linearGradient id="sky"><stop stop-color="#096561"/><stop offset=".46" stop-color="#163955"/><stop offset="1" stop-color="#404880"/></linearGradient>
+  <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#0c233b" stop-opacity=".32"/><stop offset=".47" stop-color="#ff9474" stop-opacity="0"/><stop offset=".78" stop-color="#f9ad79"/><stop offset="1" stop-color="#ffe9af"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#ffc671" stop-opacity=".56"/><stop offset="1" stop-color="#fc8a67" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff4b9"/><stop offset="1" stop-color="#ff9259"/></linearGradient>
+  <linearGradient id="hills"><stop stop-color="#55c3ad"/><stop offset=".32" stop-color="#87bdad"/><stop offset=".52" stop-color="#f4b785"/><stop offset="1" stop-color="#a89ed0"/></linearGradient>
+  <linearGradient id="sea"><stop stop-color="#146963"/><stop offset=".5" stop-color="#934238"/><stop offset="1" stop-color="#404f94"/></linearGradient>
+  <linearGradient id="ink"><stop stop-color="#043b40"/><stop offset=".54" stop-color="#152e40"/><stop offset="1" stop-color="#1d2351"/></linearGradient>
+  <linearGradient id="jade"><stop stop-color="#08776f"/><stop offset=".34" stop-color="#52d1b6"/><stop offset="1" stop-color="#117479"/></linearGradient>
+  <linearGradient id="cinnabar"><stop stop-color="#973431"/><stop offset=".55" stop-color="#ff8c59"/><stop offset="1" stop-color="#a43c2a"/></linearGradient>
+  <linearGradient id="blue"><stop stop-color="#404f94"/><stop offset=".65" stop-color="#96aaff"/><stop offset="1" stop-color="#4056ab"/></linearGradient>
   <path id="cloud" d="M0 0h84q18-1 11-9t-16 1q-4-12-16-9t-12 10H31q-11 0-13 7M14 6h60m-44 5h17"/>
-  <path id="wave" d="M-10 184C92 109 196 267 351 187S499 139 503 134"/>
+  <path id="bird" d="M0 0q6-1 10 5 3-8 10-9"/>
+  <path id="star" d="M0-4Q.4-.3 3 0Q.4.3 0 4Q-.4.3-3 0Q-.4-.3 0-4"/>
+  <pattern id="windows" width="4" height="4.5" patternUnits="userSpaceOnUse"><path stroke="#abe8c4" stroke-width="1.3" d="M0 2h2"/></pattern>
+  <g id="hall">
+   <path fill="#962e24" d="M-41-16H41V0H-41Z"/>
+   <path fill="#522a32" d="M-34-12h68V0h-68z"/>
+   <path stroke="#e35832" stroke-width="3" d="M-36-14V0m12 0v-14m12 0V0M0 0v-14m12 0V0m12 0v-14m12 0V0"/>
+   <path stroke="#ffbd65" stroke-width="6" stroke-dasharray="1 2" d="M-33-6H34"/>
+   <path fill="#482531" d="M-49-18H49L40-12H-40ZM-45-29H45L36-23H-36Z"/>
+   <path fill="#b14324" stroke="#ffdf86" stroke-width="1.25" d="M-51-21Q-44-15-32-26H32Q44-15 51-21Q47-16 35-16H-35Q-47-16-51-21ZM-46-32Q-40-26-27-38H27Q40-26 46-32Q42-27 30-27H-30Q-42-27-46-32Z"/>
+   <path stroke="#ffb34c" stroke-width="6" stroke-dasharray="1 2" d="M-31-31h62M-36-20h72"/>
+   <path stroke="#ffdb82" d="M-30-40q0 2 3 2h54q3 0 3-2M-40-14H40M-41-1H41"/>
+   <path fill="#174a59" stroke="#ffda83" d="M-5-24H5v6H-5Z"/>
+  </g>
  </defs>
  <path fill="url(#sky)" d="M0 0H480V216H0z"/>
- <circle fill="url(#sun)" cx="364" cy="71" r="34"/>
- <g fill="none" stroke="#ffd88c" stroke-width="1.2" opacity=".8">
-  <circle cx="364" cy="71" r="41"/><use href="#cloud" x="319" y="102"/><use href="#cloud" x="386" y="68"/>
-  <use href="#cloud" x="-11" y="63"/><use href="#cloud" x="72" y="47"/>
-  <path d="M0 76h124m210-48h87M105 34h35M0 30h45"/>
+ <path fill="url(#dusk)" d="M0 0H480V216H0z"/>
+ <circle fill="url(#glow)" cx="368" cy="67" r="117"/>
+ <circle fill="url(#sun)" cx="368" cy="67" r="34"/>
+ <g fill="none" stroke="#ffdc95" stroke-width="1.05" opacity=".85">
+  <circle cx="368" cy="67" r="41"/><use href="#cloud" x="389" y="57"/>
+  <use href="#cloud" x="-25" y="55"/><use href="#cloud" x="50" y="40"/>
+  <path d="M0 74h83m244-53h77M80 26h34M0 26h34m392 42h54M331 75h32m-22 5h32"/>
+  <use href="#bird" transform="translate(117 69) scale(.7)"/><use href="#bird" transform="translate(141 57) scale(.48)"/><use href="#bird" transform="translate(142 77) scale(.33)"/>
+  <path d="M188 28h42m20 0h42"/>
  </g>
- <path fill="#9ed0b6" opacity=".55" d="M0 135q18-50 42-43t44 23q22 17 30 0t27-8q23 32 51 39l85-6q44-47 51-24t31 15q36-46 54-43t65 54V216H0Z"/>
- <path fill="url(#green)" d="M0 81q32-6 47 22t29 23 27 4q67 49 102 47t118-29q47-37 53-24t41-5q42-40 63-12v109H0Z"/>
- <path fill="#0a4c4f" d="M0 141q22 10 47-7t36 6q20 21 57 18t66 36l91-7q6-10 38-11 18-2 34-23t30-16q12 8 19 1t19-21q22-11 43-40v139H0Z"/>
- <path fill="#043940" d="M0 112Q97 143 122 177T315 208Q414 187 480 128V216H0Z"/>
- <g fill="none" stroke="#ffdd99" stroke-width="1.2" opacity=".86">
-  <use href="#wave"/><use href="#wave" y="6"/><use href="#wave" y="12"/><use href="#wave" y="18"/><use href="#wave" y="24"/><use href="#wave" y="30"/>
-  <path d="M-8 201Q88 135 150 200T463 147L486 127M0 126q18-11 64 14t70 24M350 187q30-20 39-35t22-9q15 7 34-16l35-34"/>
+ <g fill="#ffe2a2"><use href="#star" transform="translate(240 28) scale(1.6)"/><use href="#star" x="173" y="39"/><use href="#star" x="309" y="46"/><use href="#star" x="51" y="22"/><use href="#star" x="453" y="18"/><circle cx="110" cy="54" r="1.1"/><circle cx="195" cy="16" r="1"/><circle cx="293" cy="14" r="1"/><circle cx="421" cy="35" r="1.3"/></g>
+ <!-- Distant ridges fade together behind the three views. -->
+ <path fill="url(#hills)" opacity=".73" d="M0 82Q23 75 46 103T83 110Q102 89 115 104T138 111Q148 109 157 123T200 143L268 144Q294 144 313 122T344 119L430 102Q453 86 480 84V216H0Z"/>
+ <path fill="#147773" d="M0 99Q22 89 47 120T86 123Q110 98 142 130T211 155V178H0Z"/>
+ <!-- Fuji -->
+ <path fill="#4a5797" d="M280 151Q338 125 383 78L400 78Q441 119 480 127V163H280Z"/>
+ <path fill="#34437e" d="M315 147L389 84 372 127 398 81 427 139 389 123 371 154Z"/>
+ <path fill="#e2dff7" d="M336 118Q366 97 383 78L400 78Q421 101 444 112L415 103 418 113 396 93 401 115 389 94 368 121 377 99 363 111 367 102Z"/>
+ <path fill="#fff2cb" d="M336 118Q366 97 383 78H400L382 88 368 104 371 96Z"/>
+ <path fill="#31396f" d="M307 153Q321 131 344 133T382 143Q414 139 433 121T480 99V174H307Z"/>
+ <!-- Victoria Harbour -->
+ <path fill="#0c515a" d="M0 156V125H20V111H33V140H44V121H57V139H68V115H76V131H90V121H107V141H119V126H128V139H142V133H154V147H175V156Z"/>
+ <path fill="#083e49" d="M37 154L38 98L41 91V85L44 80H50L53 85V91L56 98 57 154ZM85 153V106L100 93 107 108V153Z"/>
+ <path fill="url(#windows)" d="M40 99H54V149H40ZM22 114H32V146H22ZM69 118H75V145H69ZM120 128H127V146H120Z"/>
+ <path fill="none" stroke="#85d0bd" d="M85 106L100 126 85 145M85 145L100 152V78M97 96V82M85 145V106L100 93 107 108 100 126 85 126 100 106M44 82H50"/>
+ <path fill="#082e3e" d="M0 145H73V149H110V144H149V150H177V158H0Z"/>
+ <path fill="url(#sea)" d="M0 156H480V188H0Z"/>
+ <path stroke="#ffdf98" opacity=".62" d="M0 156H56m-25 4h24m52 2h14m14-3h23m165-2h134m-118 6h48m-17 3h33m-9-6h48"/>
+ <!-- The central hall and its two wings -->
+ <use href="#hall" transform="translate(177 158) scale(.62)"/><use href="#hall" transform="translate(303 158) scale(.62)"/>
+ <use href="#hall" transform="translate(240 159) scale(.94)"/>
+ <path stroke="#ffd48a" stroke-width="2" d="M147 159H333M180 163H300M191 167H289"/>
+ <path fill="#f39958" d="M230 159H250L264 176H216Z"/>
+ <path stroke="#af4a34" d="M229 161h22m-24 3h26m-28 3h30m-32 3h34m-36 3h38"/>
+ <!-- Red sails -->
+ <g transform="translate(57 120) scale(.31)">
+  <path stroke="#183746" stroke-width="3" d="M76 129V0M30 124V44m85 82V31M76 5L9 126M76 5l61 119"/>
+  <path fill="#ff7546" stroke="#ffbb60" stroke-width="3" d="M74 7Q53 19 42 41q12 25 0 55l32 12zM114 37l-26 9q12 31 0 59l26 5zM29 49L7 77q8 14 2 27l20 6z"/>
+  <path stroke="#a33425" stroke-width="3" d="M48 31l29-5M43 46h34M46 61l31 4M46 77l31 6M91 61l26-2M93 78l24 3M7 77l23-6M10 92l21 2"/>
+  <path fill="#09273a" d="M0 117q65 13 145-2l-19 20H19zM30 123v-12h53v12zM96 120v-11h23v10z"/><path stroke="#f9d59c" stroke-width="5" stroke-dasharray="5 3" d="M33 116h46m21-2h16"/>
  </g>
- <text x="242" y="137" font-family="Yu Mincho,Songti TC,Noto Serif CJK JP,serif" font-size="79" fill="#07373a" stroke="#07373a" stroke-width="5" opacity=".4" text-anchor="middle" letter-spacing="9">三韻</text>
- <text x="242" y="135" font-family="Yu Mincho,Songti TC,Noto Serif CJK JP,serif" font-size="79" fill="#fff3c7" text-anchor="middle" letter-spacing="9">三韻</text>
+ <path fill="url(#ink)" d="M0 124Q33 136 59 166Q134 149 192 168Q256 188 317 162Q337 151 369 153T433 135L480 110V216H0Z"/>
+ <g fill="none" stroke="#ffdc93" stroke-width="1">
+  <path d="M0 124Q35 136 57 165M339 154Q411 160 431 134L480 110"/>
+  <path stroke-width=".85" opacity=".83" d="M-6 219C71 163 143 237 230 221S391 228 490 156M-6 225C71 169 143 243 230 227S391 234 490 162M-6 193C89 140 151 234 265 202S389 162 490 203M-6 158C83 247 150 145 246 196S406 185 488 142"/>
+  <path d="M-6 147C83 236 150 134 246 185S406 174 488 131" stroke="url(#cinnabar)" stroke-width="8"/>
+  <path d="M-6 143C83 232 150 130 246 181S406 170 488 127M-6 151C83 240 150 138 246 189S406 178 488 135"/>
+  <path d="M-6 182C89 129 151 223 265 191S389 151 490 192" stroke="url(#jade)" stroke-width="9"/>
+  <path d="M-6 177C89 124 151 218 265 186S389 146 490 187M-6 187C89 134 151 228 265 196S389 156 490 197"/>
+  <path d="M-6 208C71 152 143 226 230 210S391 217 490 145" stroke="url(#blue)" stroke-width="8"/>
+  <path d="M-6 204C71 148 143 222 230 206S391 213 490 141M-6 212C71 156 143 230 230 214S391 221 490 149"/>
+ </g>
+ <g font-family="Yu Mincho,Songti TC,Noto Serif CJK JP,serif" font-size="78" text-anchor="middle" letter-spacing="10">
+  <text x="246" y="111" stroke="#102738" stroke-width="5" opacity=".52">三韻</text>
+  <text x="245" y="109" fill="#fff1c7">三韻</text>
+ </g>
 </svg>
